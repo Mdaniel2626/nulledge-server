@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:[Castillo Puigrredón];[Macarena];;;
+FN:[Macarena Castillo Puigrredón]
+ORG:NullEdge Technology
+TITLE:Founder
+TEL;TYPE=CELL,VOICE:+569[68789300]
+EMAIL;TYPE=PREF,INTERNET:[m.castillo@nulledgetech.com]
+URL:https://[nulledge-landing.onrender.com]
+END:VCARD
